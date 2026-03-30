@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Rencana Studi</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="background-shape"></div>
+
+<div class="container">
+    <h2>🎓 Rencana Lanjutan Studi</h2>
+    <p class="subtitle">Isi data berikut dengan lengkap dan jujur</p>
+
+    <form method="POST" action="/submit">
+
+        <div class="grid">
+            <div>
+                <label>Nama</label>
+                <input type="text" name="nama" required>
+            </div>
+
+            <div>
+                <label>Kelas</label>
+                <input type="text" name="kelas" required>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Pilihan Universitas</h3>
+
+            <label>Universitas Tujuan 1</label>
+            <input type="text" name="univ1" required>
+
+            <label>Jurusan Tujuan 1</label>
+            <input type="text" name="jurusan1" required>
+
+            <label>Universitas Tujuan 2</label>
+            <input type="text" name="univ2">
+
+            <label>Jurusan Tujuan 2</label>
+            <input type="text" name="jurusan2">
+        </div>
+
+        <div class="card">
+            <h3>📊 Nilai Rata-rata Rapor</h3>
+
+            <div class="grid">
+                <input type="number" step="0.01" name="sem1" placeholder="Semester 1" required>
+                <input type="number" step="0.01" name="sem2" placeholder="Semester 2" required>
+                <input type="number" step="0.01" name="sem3" placeholder="Semester 3" required>
+                <input type="number" step="0.01" name="sem4" placeholder="Semester 4" required>
+                <input type="number" step="0.01" name="sem5" placeholder="Semester 5" required>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Sertifikat & Penghargaan</h3>
+            <textarea name="sertifikat" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Kirim Data</button>
+    </form>
+</div>
+
+</body>
+</html>
